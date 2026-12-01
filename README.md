@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/nexvyar/section-master-card.git](https://github.com/nexvyar/section-master-card.git)
+- Live Site URL: [https://nexvyar.github.io/section-master-card/](https://nexvyar.github.io/section-master-card/)
 
 ## My process
 
@@ -65,7 +65,7 @@ Users should be able to:
 
 ## Author
 
-> Website - [Secrion Master Card](https://www.your-site.com)
+> Website - [Secrion Master Card](https://nexvyar.github.io/section-master-card/)
 
 > Frontend Mentor - [@awesomeclarence-byte](https://www.frontendmentor.io/profile/awesomeclarence-byte)
 
